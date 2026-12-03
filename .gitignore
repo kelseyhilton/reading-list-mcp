@@ -1,0 +1,18 @@
+# Your reading list (created when you first add a book)
+books.db
+
+# Never commit environment files, even fake ones
+.env
+.env.*
+
+# Python and uv
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

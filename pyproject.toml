@@ -1,0 +1,17 @@
+[project]
+name = "reading-list-mcp"
+version = "1.0.0"
+description = "A reading-list MCP server built in four parts: tools, a skill, a delete confirmation, and an attack on your own setup."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp[cli]>=2.3",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
