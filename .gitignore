@@ -1,7 +1,7 @@
 # Your reading list (created when you first add a book)
 books.db
 
-# Never commit environment files, even fake ones
+# Never commit environment files
 .env
 .env.*
 
